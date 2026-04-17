@@ -1,0 +1,216 @@
+# 폰트 토큰 명세서
+
+## 개요
+모바일 최적화 Pretendard 폰트 시스템
+
+---
+
+## 폰트 패밀리
+
+### Primary Font
+```
+Pretendard
+```
+
+**Fallback Stack:**
+```
+"Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, 
+"Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", 
+"Malgun Gothic", sans-serif
+```
+
+**CSS 변수:**
+```css
+--font-family-pretendard
+```
+
+---
+
+## 폰트 웨이트 (Font Weights)
+
+| 이름 | 값 | CSS 변수 | 용도 |
+|------|-----|----------|------|
+| Bold | 700 | `--font-weight-bold` | 강조, 헤드라인 |
+| Medium | 500 | `--font-weight-medium` | 서브헤딩, 버튼 |
+| Regular | 400 | `--font-weight-regular` | 본문, 일반 텍스트 |
+
+---
+
+## 모바일 폰트 사이즈 (Mobile Font Sizes)
+
+### Heading Styles
+
+| 스타일 | 크기 | CSS 변수 | 권장 용도 |
+|--------|------|----------|-----------|
+| H1 | 28px | `--font-size-mobile-h1` | 페이지 타이틀 |
+| H2 | 24px | `--font-size-mobile-h2` | 섹션 제목 |
+| H3 | 20px | `--font-size-mobile-h3` | 서브섹션 제목 |
+| H4 | 18px | `--font-size-mobile-h4` | 카드 제목 |
+
+### Body Styles
+
+| 스타일 | 크기 | CSS 변수 | 권장 용도 |
+|--------|------|----------|-----------|
+| Body 1 | 16px | `--font-size-mobile-body1` | 주요 본문 텍스트 |
+| Body 2 | 14px | `--font-size-mobile-body2` | 보조 본문 텍스트 |
+| Caption | 12px | `--font-size-mobile-caption` | 캡션, 라벨 |
+| Small | 10px | `--font-size-mobile-small` | 작은 주석 텍스트 |
+
+---
+
+## 라인 하이트 (Line Heights)
+
+| 이름 | 값 | CSS 변수 | 용도 |
+|------|-----|----------|------|
+| Tight | 1.25 | `--line-height-mobile-tight` | 헤드라인, 타이트한 레이아웃 |
+| Normal | 1.5 | `--line-height-mobile-normal` | 일반 텍스트 (기본값) |
+| Relaxed | 1.75 | `--line-height-mobile-relaxed` | 가독성이 중요한 긴 텍스트 |
+
+---
+
+## 자간 (Letter Spacing)
+
+| 이름 | 값 | CSS 변수 | 용도 |
+|------|-----|----------|------|
+| Tight | -0.02em | `--letter-spacing-mobile-tight` | 헤드라인, 큰 텍스트 |
+| Normal | 0 | `--letter-spacing-mobile-normal` | 일반 텍스트 (기본값) |
+| Wide | 0.02em | `--letter-spacing-mobile-wide` | 작은 텍스트, 대문자 |
+
+---
+
+## Figma 스타일 등록 가이드
+
+### 1. 헤딩 스타일
+
+#### H1 / Mobile
+- **Font:** Pretendard
+- **Weight:** Bold (700)
+- **Size:** 28px
+- **Line height:** 42px (1.5)
+- **Letter spacing:** -0.02em
+
+#### H2 / Mobile
+- **Font:** Pretendard
+- **Weight:** Bold (700) 또는 Medium (500)
+- **Size:** 24px
+- **Line height:** 36px (1.5)
+- **Letter spacing:** -0.02em
+
+#### H3 / Mobile
+- **Font:** Pretendard
+- **Weight:** Medium (500)
+- **Size:** 20px
+- **Line height:** 30px (1.5)
+- **Letter spacing:** 0
+
+#### H4 / Mobile
+- **Font:** Pretendard
+- **Weight:** Medium (500)
+- **Size:** 18px
+- **Line height:** 27px (1.5)
+- **Letter spacing:** 0
+
+### 2. 본문 스타일
+
+#### Body 1 / Mobile
+- **Font:** Pretendard
+- **Weight:** Regular (400)
+- **Size:** 16px
+- **Line height:** 24px (1.5)
+- **Letter spacing:** 0
+
+#### Body 2 / Mobile
+- **Font:** Pretendard
+- **Weight:** Regular (400)
+- **Size:** 14px
+- **Line height:** 21px (1.5)
+- **Letter spacing:** 0
+
+#### Caption / Mobile
+- **Font:** Pretendard
+- **Weight:** Regular (400)
+- **Size:** 12px
+- **Line height:** 18px (1.5)
+- **Letter spacing:** 0.02em
+
+#### Small / Mobile
+- **Font:** Pretendard
+- **Weight:** Regular (400)
+- **Size:** 10px
+- **Line height:** 15px (1.5)
+- **Letter spacing:** 0.02em
+
+### 3. 특수 스타일
+
+#### Button / Mobile
+- **Font:** Pretendard
+- **Weight:** Medium (500)
+- **Size:** 16px
+- **Line height:** 24px (1.5)
+- **Letter spacing:** 0
+
+#### Label / Mobile
+- **Font:** Pretendard
+- **Weight:** Medium (500)
+- **Size:** 14px
+- **Line height:** 21px (1.5)
+- **Letter spacing:** 0
+
+---
+
+## 코드 사용 예시
+
+### CSS
+```css
+/* 헤딩 예시 */
+.heading-1 {
+  font-family: var(--font-family-pretendard);
+  font-size: var(--font-size-mobile-h1);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-mobile-normal);
+  letter-spacing: var(--letter-spacing-mobile-tight);
+}
+
+/* 본문 예시 */
+.body-text {
+  font-family: var(--font-family-pretendard);
+  font-size: var(--font-size-mobile-body1);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-mobile-normal);
+  letter-spacing: var(--letter-spacing-mobile-normal);
+}
+```
+
+### React (Inline Styles)
+```jsx
+<h1 style={{
+  fontSize: 'var(--font-size-mobile-h1)',
+  fontWeight: 'var(--font-weight-bold)',
+  lineHeight: 'var(--line-height-mobile-normal)',
+  letterSpacing: 'var(--letter-spacing-mobile-tight)'
+}}>
+  제목
+</h1>
+```
+
+---
+
+## Figma에서 스타일 등록하는 방법
+
+1. **텍스트 레이어 선택**
+2. **우측 패널에서 Type settings 클릭**
+3. **위 명세서의 값을 입력**
+4. **스타일 아이콘(+) 클릭**
+5. **스타일 이름 입력** (예: "H1/Mobile", "Body1/Mobile")
+6. **Create style 클릭**
+
+이렇게 등록한 스타일은 팀 전체가 재사용할 수 있습니다.
+
+---
+
+## 참고 사항
+
+- 모든 토큰은 `/src/styles/theme.css` 파일에 정의되어 있습니다
+- Pretendard 폰트는 `/src/styles/fonts.css`에서 CDN으로 불러옵니다
+- `body` 태그에 기본적으로 Pretendard 폰트가 적용됩니다
+- Tailwind 유틸리티 클래스로 언제든지 오버라이드 가능합니다
